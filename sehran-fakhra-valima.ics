@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sehran and Fakhra//Walima Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sehran-fakhra-valima-20261221@valima-invitation.local
+DTSTAMP:20261205T180939Z
+DTSTART:20261221T160000Z
+SUMMARY:Sehran and Fakhra's Walima Reception
+LOCATION:Prince Marquee\, C77\, near Munawar Chowrangi\, Block 14
+  Gulistan-e-Johar\, Karachi\, Pakistan
+DESCRIPTION:Gathering at 9:00 PM. Dinner at 10:00 PM.
+  All times are Karachi time.
+URL:https://www.google.com/maps?cid=13517965083532290165
+END:VEVENT
+END:VCALENDAR

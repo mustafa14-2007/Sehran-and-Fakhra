@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sehran and Fakhra//Baraat Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sehran-fakhra-baraat-20261219@valima-invitation.local
+DTSTAMP:20261206T130958Z
+DTSTART:20261219T160000Z
+SUMMARY:Sehran and Fakhra's Baraat Ceremony
+LOCATION:Emerald Banquet\, D-1\, Block N\, North Nazimabad\,
+  near 2K Bus Stop\, Karachi\, Pakistan
+DESCRIPTION:Baraat Arrival at 9:00 PM. Dinner at 10:00 PM.
+  Rukhsati at 11:00 PM. All times are Karachi time.
+URL:https://www.google.com/maps?cid=9512446911755962221
+END:VEVENT
+END:VCALENDAR
